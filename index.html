@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="icon" href="assests/images/download.png" type="">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assests/css/bootstrap.css">
+  <link rel="stylesheet" href="assests/css/costum.css">
+  <link rel="stylesheet" href="assests/css/style.css">
+  <script>
+    window.onload = function () {
+
+      document.getElementById("loader").style.display = "none";
+
+
+    };
+
+  </script>
+</head>
+
+<body>
+  <div class="" id="loader">
+    <img src="assests/images/Infinity@1x-1.0s-200px-200px.svg" alt="">
+  </div>
+
+
+  <div class="main-wrapper">
+    <nav>
+      <header class="header d-flex justify-content-between p-2">
+        <div class="right-header d-flex align-items-center gap-3">
+          <div class="logo d-none d-md-block">
+            <a style="color: #0a3d62;" href="/"> AdLink </a>
+          </div>
+
+          <div class="logo d-none d-md-block">
+            <a href="/" class="d-flex align-items-center gap-2 text-decoration-none">
+              <img class="imglogo" src="assests/images/download.png" alt="لوغو الشركة"
+                style="height: 40px; width: auto;">
+
+            </a>
+          </div>
+
+          <div class="d-flex align-items-center">
+            <div class="px-3">
+              <a href="#"> <i class="fa-solid fa-bars" id="sidebar-toggle"></i></a>
+            </div>
+            <form action="" class="d-none d-md-block">
+              <input type="text" class="form-control" placeholder="اكتب ما تريد البحث عنه">
+            </form>
+          </div>
+        </div>
+
+        <div class="left-header d-flex align-items-center gap-3 px-3">
+          <div class="icons d-flex gap-3">
+            <div class="comment-container position-relative" id="comment-toggle">
+              <a class="comment-link" href="javascript:void(0)">
+                <i class="fa-regular fa-comment"></i>
+                <span class="badge-count"></span> </a>
+
+              <ul class="comments-dropdown shadow-sm" id="comments-menu">
+                <div class="comments-header">
+                  <h2>آخر التعليقات</h2>
+                </div>
+
+                <li class="comment-item">
+                  <div class="user-info">
+                    <img
+                      src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+                      class="user-avatar">
+                    <div class="text-content">
+                      <h4>ليث الميداني</h4>
+                      <p class="comment-text">علق على منشورك: "التصميم رائع جداً!"</p>
+                      <span class="comment-time">منذ دقيقتين</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="comment-item">
+                  <div class="user-info">
+                    <img
+                      src="assests/images/Gemini_Generated_Image_iig408iig408iig4-removebg-preview.png"
+                      class="user-avatar">
+                    <div class="text-content">
+                      <h4>ديما الأيوبي</h4>
+                      <p class="comment-text">أضافت تعليقاً في قسم الشحنات الدولية.</p>
+                      <span class="comment-time">منذ ساعة</span>
+                    </div>
+                  </div>
+                </li>
+
+                <a href="#" class="view-all-comments">مشاهدة كافة التعليقات</a>
+              </ul>
+            </div>
+
+
+
+
+            <div class="messages-container position-relative" id="messages-container">
+              <i class="fa-regular fa-envelope"></i>
+              <ul class="messages-area position-absolute text-center" id="messages-area">
+                <div class="messages-header">
+                  <h2 class="tex6">أحدث الرسائل</h2>
+                </div>
+
+                <li class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex item-menu-left align-items-center">
+                    <img
+                      src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+                      alt="avatar">
+                    <div class="user-details text-end">
+                      <h4>علاء محمد</h4>
+                      <p class="msg-preview">تم شحن البضاعة بنجاح إلى مستودع تركيا 2312...</p>
+                    </div>
+                  </div>
+                  <i class="fa-regular fa-comment"></i>
+                </li>
+
+                <li class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex item-menu-left align-items-center">
+                    <img
+                      src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+                      alt="avatar">
+                    <div class="user-details text-end">
+                      <h4>أحمد حسن</h4>
+                      <p class="msg-preview">هل يمكنني تعديل وجهة الشحنة رقم #40...</p>
+                    </div>
+                  </div>
+                  <i class="fa-regular fa-comment"></i>
+                </li>
+
+                <li class="d-flex align-items-center justify-content-between">
+                  <div class="d-flex item-menu-left align-items-center">
+                    <img
+                      src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+                      alt="avatar">
+                    <div class="user-details text-end">
+                      <h4>جاد أيوب</h4>
+                      <p class="msg-preview">شكراً لكم على سرعة التوصيل!شركة نقل رائعة</p>
+                    </div>
+                  </div>
+                  <i class="fa-regular fa-comment"></i>
+                </li>
+
+                <a href="" class="view-all">كافة الرسائل</a>
+              </ul>
+            </div>
+
+
+
+
+
+
+
+            <div class="notification-container position-relative">
+              <a class="position-relative bell" href="javascript:void(0)" id="bell-btn">
+                <i class="fa-regular fa-bell"></i>
+                <span class="badge-count"></span>
+              </a>
+
+              <ul class="notifications-dropdown shadow-sm" id="bell-dropdown">
+                <div class="notifications-header">
+                  <h2>التنبيهات</h2>
+                </div>
+
+                <li class="notification-item">
+                  <div class="user-info">
+                    <div class="icon-circle bg-warning-light">
+                      <i class="fa-solid fa-truck-fast text-warning"></i>
+                    </div>
+                    <div class="text-content">
+                      <h4>تحديث الشحنة</h4>
+                      <p class="comment-text">وصلت شحنتك رقم #4405 للمستودع.</p>
+                      <span class="comment-time">منذ 5 دقائق</span>
+                    </div>
+                  </div>
+                </li>
+                <li class="notification-item">
+                  <div class="user-info">
+                    <div class="icon-circle" style="background-color: #e6ffed;">
+                      <i class="fa-solid fa-file-invoice-dollar" style="color: #28a745;"></i>
+                    </div>
+                    <div class="text-content">
+                      <h4>تأكيد الدفع</h4>
+                      <p class="comment-text">تم استلام الدفعة المالية الخاصة بالفاتورة #8892 بنجاح.</p>
+                      <span class="comment-time">منذ ساعتين</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="notification-item">
+                  <div class="user-info">
+                    <div class="icon-circle" style="background-color: #fff0f0;">
+                      <i class="fa-solid fa-triangle-exclamation" style="color: #d9534f;"></i>
+                    </div>
+                    <div class="text-content">
+                      <h4>تنبيه المخزون</h4>
+                      <p class="comment-text">تحذير: كمية "المنتج X" وصلت للحد الأدنى.</p>
+                      <span class="comment-time">منذ 5 ساعات</span>
+                    </div>
+                  </div>
+                </li>
+
+                <li class="notification-item">
+                  <div class="user-info">
+                    <div class="icon-circle" style="background-color: #f0f7ff;">
+                      <i class="fa-solid fa-gears" style="color: #0a3d62;"></i>
+                    </div>
+                    <div class="text-content">
+                      <h4>تحديث النظام</h4>
+                      <p class="comment-text">تم تحديث لوحة التحكم للإصدار v2.4.</p>
+                      <span class="comment-time">أمس</span>
+                    </div>
+                  </div>
+                </li>
+
+                <a href="#" class="view-all-comments">مشاهدة كافة التنبيهات</a>
+              </ul>
+            </div>
+
+            <div class="avatar">
+              <img
+                src="assests/images/Gemini_Generated_Image_iig408iig408iig4-removebg-preview.png"
+                alt="">
+            </div>
+            <a data-bs-toggle="offcanvas" href="#users-online"><i
+                class="fa-solid fa-bars-staggered active-users"></i></a>
+          </div>
+      </header>
+    </nav>
+
+    <div class="sidebar" id="sidebar">
+      <div class="profile">
+        <img width="90px"
+          src="assests/images/Gemini_Generated_Image_iig408iig408iig4-removebg-preview.png"
+          alt="">
+        <h3>آلاء عدرا </h3>
+      </div>
+
+      <ul class="ul-sidebar">
+        <li class="mb-2 active">
+          <i class="fa-solid fa-house fs-5"></i>
+          <a href="" class="m-r-10">الصفحة الرئيسية</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-chart-line"></i>
+          <a href="" class="m-r-10">لوحة الإحصائيات</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-boxes-packing"></i>
+          <a href="product.html" class="m-r-10">إدارة الشحنات</a>
+        </li>
+
+
+        <li class="mb-2">
+          <i class="fa-solid fa-pen-nib"></i>
+          <a href="blog.html" class="m-r-10">المدونة</a>
+        </li>
+
+
+        <li class="mb-2">
+          <i class="fa-solid fa-ship"></i>
+          <a href="" class="m-r-10">الشحن البحري</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-truck-front"></i>
+          <a href="" class="m-r-10">الشحن البري (الأسطول)</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-plane-departure"></i>
+          <a href="" class="m-r-10">الشحن الجوي</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-warehouse"></i>
+          <a href="" class="m-r-10">المستودعات والتخزين</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-handshake"></i>
+          <a href="" class="m-r-10">العملاء والموكلين</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-id-card-clip"></i>
+          <a href="" class="m-r-10">الفريق والسائقين</a>
+        </li>
+
+        <li class="mb-2">
+          <i class="fa-solid fa-gears"></i>
+          <a href="" class="m-r-10">إعدادات النظام</a>
+        </li>
+
+      </ul>
+    </div>
+    <div class="content p-3" id="content">
+      <div class="inner-content ">
+        <div class="container-fluid">
+          <div class="row  gap-2 flex-wrap flex-md-nowrap">
+            <div class="col-md-3 stat d-flex stat-1 flex-shrink-1">
+              <div>
+                <h3 class="mb-3">إجمالي أوزان الشحن </h3>
+                <h4>1,420 طن</h4>
+                <p>تم توصيل الشحنات بسلام لـ 15 دولة مختلفة.</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-boxes-packing fs-1 text-white "></i>
+              </div>
+
+            </div>
+            <div class="col-md-3 stat d-flex stat-2 flex-shrink-1">
+              <div>
+                <h3 class="mb-3">إجمالي الحاويات المشحونة </h3>
+                <h4>840 حاوية</h4>
+                <p>تم شحنها عبر 12 خطاً ملاحياً دولياً هذا الشهر.</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-ship fs-3 text-white"></i>
+              </div>
+
+            </div>
+            <div class="col-md-3 stat d-flex stat-3 flex-shrink-1">
+              <div>
+                <h3 class="mb-3">شحنات إكسبريس (جوي) </h3>
+                <h4>120 طرد</h4>
+                <p>شحنات عاجلة تم تسليمها في أقل من 48 ساعة بسلام.</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-plane-departure fs-3 text-white"></i>
+              </div>
+
+            </div>
+            <div class="col-md-3 stat d-flex stat-4 flex-shrink-1">
+              <div>
+                <h3 class="mb-3">شبكة الوكلاء الدوليين </h3>
+                <h4>24 دولة</h4>
+                <p>نمتلك شراكات استراتيجية في 3 قارات لتسهيل عمليات التخليص.</p>
+              </div>
+              <div>
+                <i class="fa-solid fa-earth-americas fs-3 text-white"></i>
+              </div>
+
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6 mb-3 p-r-0">
+              <div class="card">
+                <p class="chart-title text-center">تحليل تدفق الشحنات الدولي</p>
+                <div id="chart">
+
+                </div>
+              </div>
+
+            </div>
+            <div class="col-md-6 .p-l-0">
+              <div class="card">
+                <p class="chart-title text-center">توزيع أنماط الشحن.</p>
+                <div id="chart1">
+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="users-online" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasExampleLabel">المستخدمين المتصلين</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="alert alert-success">
+        طاقم العمل المناوب
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4>محمد الأحمد</h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4> أحمد منصور </h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4>محمد الحلاق</h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4>ياسين إبراهيم</h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4>جمال الدين قاسم</h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4>عمر الخطيب</h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+      <div class="item-side-menu d-flex mb-3">
+        <div class="avatar-info position-relative">
+          <div style="width: 10px; height: 10px;" class="spinner-grow text-success row-user grow-user" role="status">
+            <span class="visually-hidden">Loading...</span>
+          </div>
+          <img width="50px"
+            src="assests/images/63477498-illustration-de-generique-masculin-avatar-dans-gris-tons-pour-anonyme-profil-espace-reserve-avec-neutre-expression-concu-pour-utilisation-dans-en-ligne-plates-formes-et-social-medias-vectorie.png"
+            alt="">
+          <h4>ليث الميداني</h4>
+        </div>
+
+        <div class="contact-info">
+          <i class="fa-brands fa-whatsapp whatsapp-icon"></i>
+
+          <i class="fa-brands fa-facebook-messenger messenger-icon"></i>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+  <script src="assests/js/charts.js"> </script>
+  <script src="assests/js/bootstrap.js"></script>
+  <script src="assests/js/script.js"></script>
+</body>
+
+</html>

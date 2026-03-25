@@ -1,0 +1,774 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Cairo:wght@200..1000&display=swap');
+
+body {
+  
+    background-color: #e2dddd;
+}
+ul {
+    list-style-type: none;
+    padding: 0px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    width: 250px;
+    text-align: center;
+    border-left: 1px solid #89e1f9;
+}
+.logo a {
+    font-size: 20px;
+    color: #0a3d62;
+    font-weight: bold;
+}
+.header {
+    background-color: #ffffff51;
+    box-shadow: 3px 3px 3px #a7a6a6;
+}
+.sidebar {
+    width: 250px;
+    background-color: #376089;
+    height:100vh;
+    position: fixed;
+    overflow: hidden;
+    transition: 0.3s;
+    overflow-y: scroll;
+    top: 55px;
+}
+.content {
+    /* background-color: rgb(129, 124, 117); */
+    height: 100vh;
+    margin-right: 250px;
+    margin-top: 45px;
+    transition: 0.3s;
+
+}
+@media (max-width: 767px){
+    .sidebar {
+        width: 250px;
+        right: -250px;
+    }
+    .content {
+        margin-right: 0px;
+    }
+}
+.icons i {
+    font-size: 20px;
+    color: #0a3d62;
+}
+.active-users {
+        font-size: 20px;
+    color: #0a3d62;
+}
+.avatar img{
+    width: 40px;
+    border-radius: 50%;
+    border: 1px solid #0a3d62;
+}
+.profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+.profile img {
+    border-radius: 50%;
+    border: 1px solid #ccc;
+    padding: 2px;
+}
+.profile h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.ul-sidebar li a{
+    color: white;
+}
+.ul-sidebar li i{
+    color: white;
+}
+.ul-sidebar li{
+    cursor: pointer;
+    
+    padding: 5px;
+    border-radius: 5px;
+}
+.ul-sidebar li:hover {
+        cursor: pointer;
+    background-color: #ccccccab;
+    padding: 5px;
+    border-radius: 5px;
+}
+.ul-sidebar {
+    margin-left: 10px;
+    padding-right: 10px;
+}
+.active {
+   background-color: #ccccccab;
+}
+#sidebar-toggle {
+    color: #0a3d62;
+}
+
+
+/* تخصيص عرض شريط التمرير */
+#sidebar::-webkit-scrollbar {
+    width: 8px; /* عرض شريط التمرير */
+}
+
+/* تخصيص المسار (الخلفية) */
+#sidebar::-webkit-scrollbar-track {
+    background: #6c6c6e; /* لون الخلفية */
+    border-radius: 10px; /* حواف مستديرة */
+}
+
+/* تخصيص الجزء المتحرك */
+#sidebar::-webkit-scrollbar-thumb {
+    background: #dddddd;
+    border-radius: 10px;
+}
+
+/* تخصيص الزر عند التمرير فوقه */
+#sidebar::-webkit-scrollbar-thumb:hover {
+    background: #dcdcdc;
+}
+
+.bell::after {
+    position: absolute;
+    content: "5"; 
+    background-color: red;
+    width: 16px; 
+    height: 16px;
+    border-radius: 50%;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    top: -5px;
+    right: -5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white; 
+}
+
+.comment::after {
+    position: absolute;
+    content: "6"; 
+    background-color: red;
+    width: 16px; 
+    height: 16px;
+    border-radius: 50%;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    top: -5px;
+    right: -5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white; 
+}
+
+.envelope::after {
+    position: absolute;
+    content: "8"; 
+    background-color: red;
+    width: 16px; 
+    height: 16px;
+    border-radius: 50%;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    top: -5px;
+    right: -5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid white; 
+}
+.stat {
+border-radius: 10px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+
+
+}
+.stat-1{
+    background-image: linear-gradient(15deg, #65a8ce 0%, #0c6d97 100%); padding: 20px;
+
+}
+.stat-2{
+    background-image: linear-gradient(15deg, #0c6d97 0%, #65a8ce 100%); padding: 20px;
+
+}
+.stat-3{
+    background-image: linear-gradient(15deg, #678ea4 0%, #0c6d97 100%); padding: 20px;
+
+}
+.stat-4{
+    background-image: linear-gradient(15deg, #0c6d97 0%, #65a8ce 100%); padding: 20px;
+
+}
+
+.stat h3 {
+    color: white;
+    font-family: almarai;
+    font-size: 25px;
+    font-weight: bold;
+}
+.stat h4 {
+    color: white;
+    font-family: almarai;
+    font-size: 18px;
+    font-weight: bold;
+}
+.stat p {
+    color: white;
+    font-family: almarai;
+    font-size: 15px;
+}
+.chart-title {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 800;
+    color: #0a3d62; /* نفس الأزرق الداكن الذي اخترناه */
+    border-right: 5px solid #6daeef; /* خط جانبي صغير يعطي جمالية */
+    padding-right: 10px;
+    padding-top: 10px;
+}
+.card {
+    margin-top: 10px;
+}
+
+#chart1 {
+    height: 400px;
+}
+
+#chart {
+    height: 400px;
+}
+
+
+.stat {
+    transition: all 0.3s ease-in-out; 
+    cursor: pointer; 
+}
+
+
+.stat:hover {
+    transform: scale(1.01); 
+    z-index: 10; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2) !important; 
+}
+
+
+.stat:hover i {
+    transform: rotate(-10deg);
+    transition: all 0.3s ease;
+}
+.imglogo {
+    border-radius: 50%;
+}
+.ck-editor__editable_inline {
+    min-height: 400px !important;
+    height: 400px !important;
+}
+
+.avatar-info  {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.item-side-menu  {
+    display: flex;
+    justify-content: space-between;
+    background-color: #eee;
+    border-radius: 5px;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 2px solid #0a3d62;
+}
+
+.avatar-info img {
+   width: 50px;
+   border-radius: 50%;
+   border: 1px solid #0a3d62;
+}
+
+.avatar-info h4 {
+    font-size: 16px;
+    font-weight: 700;
+}
+.contact-info {
+    display: flex;
+    gap: 15px;
+}
+.whatsapp-icon {
+  color: #43e97b;
+  font-size: 20px;
+}
+.messenger-icon {
+     color: #00B2FF;
+     font-size: 20px;
+}
+.contact-info i {
+    transition: 0.5s;
+}
+.contact-info i:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+.grow-user {
+    position: absolute;
+    top: 0;
+}
+
+#loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+}
+/* الحاوية الرئيسية مع تأثير الظل العائم */
+.messages-area {
+    background-color: #ffffff;
+    width: 320px;
+    position: absolute;
+    top: 55px;
+    left: -20px;
+    border-radius: 15px; /* زوايا أكثر نعومة */
+    /* ظل ثلاثي الأبعاد يعطي عمقاً حقيقياً */
+    box-shadow: 0 15px 35px rgba(10, 61, 98, 0.15), 0 5px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(10, 61, 98, 0.1);
+    overflow: hidden;
+    display: none;
+    z-index: 1000;
+    /* إضافة حركة ظهور ناعمة */
+    animation: slideDown 0.3s ease-out;
+}
+
+/* @keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+} */
+
+/* الهيدر بتدرج لوني عصري */
+.messages-header {
+    background: linear-gradient(135deg, #0a3d62 0%, #1e5a84 100%);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.messages-header h2 {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0;
+    color: white;
+    letter-spacing: 0.5px;
+}
+
+/* تنسيق العناصر داخل القائمة */
+.messages-area li {
+    padding: 12px 18px;
+    border-bottom: 1px solid #f5f5f5;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+/* تأثير الإبداع عند تمرير الماوس */
+.messages-area li:hover {
+    background-color: #f0f7ff; /* لون أزرق خفيف جداً */
+    border-right: 4px solid #1e5a84; /* خط جانبي عند التحديد */
+    padding-right: 22px;
+}
+
+/* تنسيق الصور الشخصية */
+.item-menu-left img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.item-menu-left h4 {
+    font-size: 14px;
+    margin: 0;
+    color: #2c3e50;
+    font-weight: 500;
+    padding: 10px;
+}
+
+/* المثلث العلوي - جعله متناسقاً مع الهيدر */
+.messages-header::after {
+    position: absolute;
+    content: "";
+    top: -18px;
+    left: 28px;
+    border: 9px solid;
+    border-color: transparent transparent #0a3d62 transparent;
+}
+
+/* تنسيق الحاوية لتوزيع العناصر من اليمين لليسار */
+.messages-area li {
+    display: flex;
+    flex-direction: row-reverse; /* ترتيب العناصر من اليمين */
+    align-items: center;
+    padding: 12px 15px;
+    gap: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* تنسيق النصوص لتكون محاذية لليمين */
+.user-details {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    margin-right: 10px; /* مسافة بين النص والصورة */
+}
+
+.user-details h4 {
+    font-size: 14px;
+    margin: 0;
+    font-weight: bold;
+    color: #333;
+}
+
+.msg-preview {
+    font-size: 12px;
+    color: #777;
+    margin: 0;
+    /* تحديد الاتجاه لليمين */
+    direction: rtl; 
+}
+
+/* تنسيق الصورة الشخصية */
+.avatar-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+
+/* الحاوية والقائمة */
+.comments-dropdown {
+    background-color: white;
+    width: 320px;
+    position: absolute;
+    top: 50px;
+    left: -150px; 
+    border-radius: 12px; /* غيرتها لـ 12 لتناسب الهيدر والزر */
+    display: none; 
+    z-index: 1000;
+    padding: 0;
+    list-style: none;
+    border: 1px solid #eee;
+    overflow: hidden; /* عشان الزوايا من تحت تضل دائرية */
+    direction: rtl; /* هاد بيخلي كل القائمة تبدأ من اليمين */
+}
+
+.comments-header {
+    background: linear-gradient(135deg, #0a3d62 0%, #376089 100%);
+    padding: 12px;
+    border-radius: 12px 12px 0 0;
+    color: white;
+    text-align: center;
+}
+
+.comment-item {
+    padding: 15px;
+    border-bottom: 1px solid #f9f9f9;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* التعديل الجوهري هون */
+.user-info {
+    display: flex;
+    flex-direction: row; /* رجعناه عادي لأننا فعلنا direction: rtl فوق */
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    flex-shrink: 0; 
+}
+
+.text-content {
+    flex: 1;
+    text-align: right; /* الكلام يبدأ من اليمين */
+}
+
+.text-content h4 { font-size: 14px; margin: 0; color: #333; font-weight: bold; }
+.comment-text { font-size: 12px; color: #666; margin: 4px 0; }
+.comment-time { font-size: 10px; color: #aaa; }
+
+.view-all-comments {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+    color: #0a3d62;
+    text-decoration: none;
+    background: #fdfdfd;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+.comments-header h2 {
+    font-size: 16px !important; /* يمكنكِ تجربة 13px إذا أردتِ أصغر */
+    font-weight: 500; /* لجعل الخط أنحف قليلاً وأقل ضخامة */
+    margin: 0;
+    line-height: 1.2;
+}
+/* تأثير الهوفر على الرسائل والتعليقات */
+.comment-item, .message-item {
+    transition: all 0.3s ease-in-out !important; /* لجعل انتقال اللون ناعم */
+    cursor: pointer;
+    position: relative;
+}
+
+.comment-item:hover, .message-item:hover {
+    background-color: #f0f7ff !important; /* لون أزرق فاتح جداً هادئ */
+    transform: translateX(-5px); /* إزاحة بسيطة لليسار تعطي طابع تفاعلي */
+    box-shadow: inset 4px 0 0 #0a3d62; /* خط عمودي صغير جهة اليمين يظهر عند الهوفر */
+}
+
+
+/* الحاوية الأب لضمان ثبات القائمة تحت الجرس */
+.notification-container {
+    position: relative !important; 
+    display: inline-block;
+}
+
+/* القائمة المنسدلة - تم حل مشكلة التوسط والبوردر رديوس */
+/* الحاوية الأب لضمان ثبات القائمة تحت الجرس */
+.notification-container {
+    position: relative !important; 
+    display: inline-block;
+}
+
+.notifications-dropdown {
+    background-color: white !important;
+    width: 320px !important;
+    position: absolute !important;
+   top: 55px !important;
+    
+    /* الحل الجذري لإجبارها على اليمين */
+    left: auto !important; 
+    right: -280px !important; 
+    width: 320px !important; /* جربي هذه القيمة، ستدفع القائمة لليمين تحت الجرس */
+    display: none;
+    /* إلغاء أي تحريك قديم */
+    transform: none !important; 
+    
+    border-radius: 15px !important;
+    border: 1px solid #eee !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+    z-index: 9999 !important;
+    padding: 0 !important;
+    overflow: hidden !important; 
+    direction: rtl !important;
+}
+/* حركة الظهور المعتمدة */
+.show-bell {
+    display: block !important;
+    animation: slideDown 0.3s ease-out;
+}
+
+/* الهيدر وتصغير الخط كما طلبتِ */
+.notifications-header {
+    background: linear-gradient(135deg, #0a3d62 0%, #376089 100%);
+    padding: 10px;
+    text-align: center;
+}
+
+.notifications-header h2 { 
+    font-size: 14px !important; 
+    color: white;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* تأثير الهوفر على الإشعارات */
+.notification-item {
+    padding: 12px;
+    border-bottom: 1px solid #f9f9f9;
+    transition: all 0.2s ease-in-out; /* حركة ناعمة للهوفر */
+    cursor: pointer;
+}
+
+.notification-item:hover {
+    background-color: #f8fbff !important; /* لون الهوفر الأزرق الفاتح */
+}
+
+/* تنسيق المحتوى الداخلي */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.text-content { 
+    text-align: right; 
+    flex: 1; 
+}
+
+.text-content h4 { 
+    font-size: 13px; 
+    margin: 0; 
+    font-weight: bold; 
+    color: #333;
+}
+
+.comment-text { 
+    font-size: 11px; 
+    color: #666; 
+    margin: 2px 0; 
+    line-height: 1.4;
+}
+
+.comment-time {
+    font-size: 10px;
+    color: #aaa;
+}
+/* حركة الظهور المعتمدة */
+.show-bell {
+    display: block !important;
+    animation: slideDown 0.3s ease-out;
+}
+
+/* الهيدر وتصغير الخط كما طلبتِ */
+.notifications-header {
+    background: linear-gradient(135deg, #0a3d62 0%, #376089 100%);
+    padding: 10px;
+    text-align: center;
+}
+
+.notifications-header h2 { 
+    font-size: 14px !important; 
+    color: white;
+    margin: 0;
+    font-weight: 500;
+}
+
+/* الحالة الطبيعية للإشعار */
+.notification-item {
+    padding: 12px 15px; /* المسافة الأصلية */
+    border-right: 4px solid transparent; /* خط شفاف لكي لا يقفز المحتوى عند الظهور */
+    transition: all 0.3s ease-in-out; /* سرعة ونوع الحركة */
+    cursor: pointer;
+    background-color: white;
+}
+
+/* حالة الهوفر (عند مرور الماوس) */
+.notification-item:hover {
+    background-color: #f0f7ff; /* اللون الأزرق الخفيف */
+    border-right: 4px solid #1e5a84; /* ظهور الخط الجانبي */
+    padding-right: 22px; /* دفع المحتوى لليسار قليلاً لإعطاء شعور بالحركة */
+}
+
+/* تنسيق المحتوى الداخلي */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-circle {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.text-content { 
+    text-align: right; 
+    flex: 1; 
+}
+
+.text-content h4 { 
+    font-size: 13px; 
+    margin: 0; 
+    font-weight: bold; 
+    color: #333;
+}
+
+.comment-text { 
+    font-size: 11px; 
+    color: #666; 
+    margin: 2px 0; 
+    line-height: 1.4;
+}
+
+.comment-time {
+    font-size: 10px;
+    color: #aaa;
+}
+
+
+/* إجبار حاوية الأيقونات اليسرى على التراصف الأفقي */
+.left-header {
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: row-reverse !important; /* لترتيبهم من اليمين لليسار داخل الجهة اليسرى */
+    gap: 15px !important;
+}
+
+/* تنسيق حاوية الأيقونات (جرس، رسائل، تعليقات) */
+.icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 15px !important;
+    margin: 0 !important;
+}
+
+/* ضمان بقاء الأفاتار والأيقونات الأخرى كعناصر سطرية */
+.avatar, .comment-container, .messages-container, .notification-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* تصحيح هوامش صورة الأفاتار */
+.avatar img {
+    margin: 0 !important;
+    display: block;
+}    
+    
